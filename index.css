@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f2f4f8;
+    color: #222;
+}
+
+/* ===== Header ===== */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 60px;
+    background: #ffffff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 700;
+    color: #1f3c88;
+    letter-spacing: 2px;
+}
+
+nav a {
+    margin-left: 35px;
+    text-decoration: none;
+    color: #222;
+    font-weight: 500;
+    position: relative;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #6ddccf;
+    left: 0;
+    bottom: -6px;
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* ===== Hero ===== */
+.hero {
+    height: 85vh;
+    background: linear-gradient(
+        rgba(31,60,136,0.6),
+        rgba(31,60,136,0.6)
+    ), url("../images/hero.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-box {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    padding: 60px;
+    border-radius: 30px;
+    max-width: 600px;
+    color: #fff;
+}
+
+.hero-box h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-box p {
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+
+/* Button */
+.btn {
+    padding: 15px 40px;
+    background: #6ddccf;
+    color: #000;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 40px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #58c2b6;
+}
+
+/* ===== About ===== */
+.about {
+    padding: 100px 60px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.about-text {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.about-text h2 {
+    font-size: 36px;
+    color: #1f3c88;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    max-width: 700px;
+    margin: auto;
+    color: #555;
+}
+
+/* Cards */
+.about-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card h3 {
+    color: #1f3c88;
+    margin-bottom: 10px;
+}
+
+/* ===== Footer ===== */
+footer {
+    background: #1f3c88;
+    color: #fff;
+    text-align: center;
+    padding: 30px;
+}
